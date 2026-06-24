@@ -1,2 +1,5 @@
-# example-code
-Examples of my code and case-studies for applications.
+# Example code and case studies for Oliver Nicholls, Imperial
+
+## Index
+
+- [Case Study: Diagnosing a Hidden Data-Quality Blind Spot in a Multi-Stage ML Pipeline](phd_research/case_study_hidden_data_quality_blind_spot.md)
