@@ -7,3 +7,6 @@
 
 - [Multi-Exponential Resolvability Analysis](mit_research/multi_exponential_resolvability_analysis.ipynb)
   A JAX notebook estimating how many exponential decay rates can be resolved from a noisy signal, via a singular-value analysis of the Laplace transform (Bertero et al., 1982). It reproduces a published result, then generalises it with a vectorised SNR / dynamic-range sweep and a spacing-probability model. Demonstrates applied numerical methods and clean, efficient JAX.
+
+- [Iso-Information Tokenisation: Adaptive Byte Patching](phd_research/isobyte/) ([case study](phd_research/isobyte/case_study_iso_information_tokenisation.md), [entropy model](phd_research/isobyte/entropy.py), [patcher](phd_research/isobyte/byte_patcher.py))
+  An excerpt from my ongoing PhD work on adaptive tokenisation for byte-level language models: a Mamba-2 entropy model measures per-byte information content directly, and a budget-gated patcher uses that signal to cut longer, information-matched patches in place of fixed-rate BPE tokens. Unpublished, in-progress research — the write-up is explicit about what's settled and what's still open.
